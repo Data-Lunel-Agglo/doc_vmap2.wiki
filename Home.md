@@ -48,7 +48,7 @@ Les utilisateurs peuvent manipuler la zone observée via l'interface ou directem
 
 Informations géographiques relative à la carte visualisée, et coordonnées relatives au positionnement de la souris.
 
-![Interface vMap2](img/interface_vmap2.png)
+![Interface vMap2](https://github.com/Data-Lunel-Agglo/doc_vmap2/blob/main/img/acces_cartes.png)
 
 </br>
 
