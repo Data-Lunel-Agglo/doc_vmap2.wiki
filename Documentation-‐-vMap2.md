@@ -2,7 +2,7 @@ Initiation à l’utilisation de l'application cartographique vMap 2- Documentat
 
 ## Accéder à vMap2? 🗺️
 
-### Compte utilisateur :
+### Compte utilisateur 
 
 Actuellement l'accès à l'application vMap2 nécessite obligatoirement un compte (il n'y a pas d'accès "public")
 
@@ -14,7 +14,7 @@ Pour toute demande de compte, merci de bien vouloir envoyer un mail à l'adresse
 
 ⚠️ **L'Accès aux informations cadastrales devra être justifié**
 
-### Connexion à vMap2 :
+### Connexion à vMap2 
 Pour accéder à la plateforme, merci de taper ou copier/coller l’adresse suivante dans votre navigateur:
 [https://carto.lunelagglo.fr/](https://carto.lunelagglo.fr/)
 
