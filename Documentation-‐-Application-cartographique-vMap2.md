@@ -1,6 +1,6 @@
 Initiation à l’utilisation de l'application cartographique vMap 2- Documentation de prise en main
 
-## Comment accéder à vMap2?
+## Comment accéder à vMap2? 🗺️
 
 ### Compte utilisateur :
 
